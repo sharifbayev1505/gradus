@@ -1,0 +1,49 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #065245; /* Yengil kulrang */
+    padding: 20px;
+}
+.container {
+    max-width: 500px;
+    margin: auto;
+    padding: 20px;
+    background-color: #ffffff; /* Oq fon */
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+}
+h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #333; /* To'q qora yoki qorong'u kulrang matn */
+}
+select, input, button {
+    width: 90%;
+    padding: 12px;
+    margin-bottom: 12px;
+    border-radius: 5px;
+    border: 1px solid #ccc; /* Engil kulrang chegaralar */
+    font-size: 16px;
+}
+button {
+    background-color: #043f6e; /* Yoritilgan ko'k rang */
+    color: white;
+    cursor: pointer;
+}
+button:hover {
+    background-color: #1976D2; /* Tugma hover holati uchun biroz to'qroq ko'k */
+}
+.result-container {
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.result {
+    text-align: left;
+    font-size: 18px;
+    font-weight: bold;
+    padding: 10px;
+    border-radius: 5px;
+    
+    color: #202020; /* To'q qora matn */
+}
